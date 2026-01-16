@@ -1,0 +1,15 @@
+.Parent{
+  margin: 0px 0px 0px 0px;
+  background-color: lightsalmon;
+
+}
+.Align{
+    display: flex;
+}
+.Child{
+  width: 100vw;;
+    flex: 1;
+    flex-grow: 1;
+    display:flex;
+    flex-direction: row;
+}

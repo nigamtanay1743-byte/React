@@ -1,0 +1,19 @@
+.Hello
+{
+    border:2px solid  rgb(251, 246, 246);
+    border-radius: 12px;
+    height: 300px;
+    width: 200px;
+    box-shadow: 10px 10px 5px grey;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.Image{
+    height: 150px;
+    width: 150px;
+    border-radius: 12px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10px;
+}

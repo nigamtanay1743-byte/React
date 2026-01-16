@@ -1,0 +1,20 @@
+.Nav{
+    background-color: #74a058;
+    padding: 10px;
+    width:100%;
+    height:5vh;
+}
+#NavHelp{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+li{
+    list-style-type: none;
+    margin: 0 15px;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;}

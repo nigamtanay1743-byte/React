@@ -1,0 +1,16 @@
+.App{
+  display:flex;
+  flex-direction: column;
+}
+.Navbar{
+  background-color: #c54435;
+  padding: 1rem;
+  color: white;
+  text-align: center;
+}
+.MainContent{
+  padding: 1rem;
+  display:flex;
+  flex-direction: column;
+  column-gap: 70px;
+}

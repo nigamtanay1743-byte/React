@@ -1,0 +1,6 @@
+.Parent{
+    display: flex;
+    flex-direction: parent;
+    align-items: center;
+    justify-content: center;
+}

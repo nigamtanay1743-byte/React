@@ -1,0 +1,40 @@
+.Navigation{
+    display:flex;
+    margin-top: 0px;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: rgb(43, 40, 40);
+    padding: 15px;
+    margin-bottom: 20px;
+    height: 30px;
+    align-items: center;
+}
+li{
+    color:aliceblue;
+    list-style: none;
+
+}
+a{
+    text-decoration: none;
+    color:aliceblue;
+    font-size: 20px;
+}
+    input{
+        height: 20px;
+        border-radius: 10px;
+        background-color: rgb(48, 42, 42, .74);
+        text-align: center;
+        color: whitesmoke;
+        margin-right: 30px;
+    }
+    .RightNav{
+        display:flex;
+        flex-direction: row;
+        gap: 20px;
+        align-items: center;
+        margin-right: 10px;
+    }
+    #Log
+    {
+        color:rgb(231, 234, 234);
+    }

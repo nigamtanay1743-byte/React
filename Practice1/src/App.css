@@ -1,0 +1,29 @@
+.Parent {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  background-color: lightsalmon;
+  border: 2px solid black;
+}
+
+.Hello {
+  color: red;
+  text-align: center;
+}
+
+button {
+  background-color: green;
+  color: white;
+  padding: 10px 20px;
+  border: solid;
+  border-color: black;
+  box-shadow: 2px 2px 5px grey;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 20px;
+}
+
+#counter {
+  text-align: center;
+  font-size: 40px;
+}
